@@ -14,6 +14,4 @@
     <img src="https://img.shields.io/badge/GitHub-ZRZRING-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=ZRZRING&color=7aa2f7&style=flat-square&label=Profile+Views" alt="Profile Views" />
-</div>
-
-<img src="https://raw.githubusercontent.com/ZRZRING/ZRZRING/output/footer.svg" width="100%" />
+</div
